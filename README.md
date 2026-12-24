@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Virendra%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=WordPress%20%7C%20WooCommerce%20%7C%20Shopify%20Developer&descAlignY=58&descSize=18" width="100%" alt="Virendra Kumar, WordPress, WooCommerce and Shopify Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Virendra%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Senior%20Web%20Developer%20%26%20Team%20Lead%20%7C%20WordPress%20%7C%20Shopify&descAlignY=58&descSize=18" width="100%" alt="Virendra Kumar, Senior Web Developer and Team Lead, WordPress and Shopify" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=I+build+fast%2C+responsive+websites;Custom+themes%2C+plugins+and+online+stores;Speed+optimization+and+hacked+site+recovery" alt="I build fast, responsive websites" />
 

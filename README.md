@@ -5,6 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=I+build+fast%2C+responsive+websites;Custom+themes%2C+plugins+and+online+stores;Speed+optimization+and+hacked+site+recovery" alt="I build fast, responsive websites" />
 
 [![Upwork](https://img.shields.io/badge/Hire_me_on_Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01eee836f24b8b6328?utm_campaign=LLM_claude_MCP_freelancerprofile&utm_content=freelancerprofile&utm_medium=LLM&utm_source=claude)
+[![Website](https://img.shields.io/badge/The_Rapid_Services-2c5364?style=for-the-badge&logo=googlechrome&logoColor=white)](https://therapidservices.in/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/virendra-gautam760)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:virendragautam760@gmail.com)
 
@@ -17,6 +18,8 @@ Is your website slow, broken, or not bringing in leads or sales? I build and fix
 | 🗓️ Experience | 🌐 Websites | ⚡ PageSpeed | 📍 Based in |
 |:---:|:---:|:---:|:---:|
 | **8+ years** | **70+ delivered** | **90–96** | **Delhi, India** |
+
+I love building web apps with PHP, HTML, CSS, JavaScript and Java. 🌱 Currently learning **Data Structures and Algorithms**.
 
 ## 🚀 What I Do
 
@@ -32,7 +35,7 @@ Is your website slow, broken, or not bringing in leads or sales? I build and fix
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=wordpress,php,laravel,js,jquery,html,css,bootstrap,mysql,nodejs,express,mongodb&perline=6" alt="WordPress, PHP, Laravel, JavaScript, jQuery, HTML, CSS, Bootstrap, MySQL, Node.js, Express, MongoDB" />
+<img src="https://skillicons.dev/icons?i=wordpress,php,laravel,java,js,jquery,html,css,bootstrap,mysql,nodejs,express,mongodb&perline=6" alt="WordPress, PHP, Laravel, Java, JavaScript, jQuery, HTML, CSS, Bootstrap, MySQL, Node.js, Express, MongoDB" />
 
 <br/>
 
@@ -59,6 +62,7 @@ Is your website slow, broken, or not bringing in leads or sales? I build and fix
 
 [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://twitter.com/viren760)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/mr._ivirendra)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/100008307051200)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/virendra)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />

@@ -1,41 +1,44 @@
-# Hi, I'm Virendra Kumar 👋
+<div align="center">
 
-**WordPress, WooCommerce & Shopify Developer** based in Delhi, India.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Virendra%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=WordPress%20%7C%20WooCommerce%20%7C%20Shopify%20Developer&descAlignY=58&descSize=18" width="100%" alt="Virendra Kumar, WordPress, WooCommerce and Shopify Developer" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=I+build+fast%2C+responsive+websites;Custom+themes%2C+plugins+and+online+stores;Speed+optimization+and+hacked+site+recovery" alt="I build fast, responsive websites" />
+
+[![Upwork](https://img.shields.io/badge/Hire_me_on_Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01eee836f24b8b6328?utm_campaign=LLM_claude_MCP_freelancerprofile&utm_content=freelancerprofile&utm_medium=LLM&utm_source=claude)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/virendra-gautam760)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:virendragautam760@gmail.com)
+
+</div>
+
+## 👨‍💻 About Me
 
 Is your website slow, broken, or not bringing in leads or sales? I build and fix websites that load fast, work on every device, and are easy to maintain.
 
-- 8+ years of web development experience, including team lead work
-- 70+ websites delivered in travel, e-commerce, education, healthcare and retail
-- 90–96 Google PageSpeed scores across projects
+| 🗓️ Experience | 🌐 Websites | ⚡ PageSpeed | 📍 Based in |
+|:---:|:---:|:---:|:---:|
+| **8+ years** | **70+ delivered** | **90–96** | **Delhi, India** |
 
 ## 🚀 What I Do
 
-- Custom WordPress themes and plugins
-- WooCommerce stores, custom checkout and payment gateways (Razorpay, Stripe, PayU, CCAvenue)
-- Shopify store setup, theme customization and fixes
-- Speed optimization and Core Web Vitals
-- Bug fixing, malware removal and hacked site recovery
-- Redesigns, migrations and ongoing maintenance
-- CRM and automation: Zoho CRM, HubSpot, Mailchimp, WhatsApp API
+| | |
+|---|---|
+| 🎨 **WordPress** | Custom themes, plugins, Elementor, redesigns |
+| 🛒 **E-commerce** | WooCommerce, Shopify, BigCommerce, payment gateways |
+| ⚡ **Performance** | Core Web Vitals, caching, CDN, image cleanup |
+| 🛡️ **Care** | Bug fixes, malware removal, maintenance, migrations |
+| 🔗 **Automation** | Zoho CRM, HubSpot, Mailchimp, WhatsApp API |
 
 ## 🛠️ Tech Stack
 
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat&logo=woocommerce&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat&logo=shopify&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat&logo=jquery&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Elementor](https://img.shields.io/badge/Elementor-92003B?style=flat&logo=elementor&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+<div align="center">
 
-- Also working with: Node.js, Express, MongoDB, BigCommerce
+<img src="https://skillicons.dev/icons?i=wordpress,php,laravel,js,jquery,html,css,bootstrap,mysql,nodejs,express,mongodb&perline=6" alt="WordPress, PHP, Laravel, JavaScript, jQuery, HTML, CSS, Bootstrap, MySQL, Node.js, Express, MongoDB" />
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=aws,docker,firebase,linux,git,postman,babel,figma,xd&perline=9" alt="AWS, Docker, Firebase, Linux, Git, Postman, Babel, Figma, Adobe XD" />
+
+</div>
 
 ## 📂 Selected Work
 
@@ -50,8 +53,14 @@ Is your website slow, broken, or not bringing in leads or sales? I build and fix
 
 ## 📫 Let's Work Together
 
-Send me your site or store link and the problem you're facing, and I'll reply with a clear plan.
+<div align="center">
 
-[Hire me on Upwork](https://www.upwork.com/freelancers/~01eee836f24b8b6328?utm_campaign=LLM_claude_MCP_freelancerprofile&utm_content=freelancerprofile&utm_medium=LLM&utm_source=claude) · [LinkedIn](https://www.linkedin.com/in/virendra-gautam760) · [X](https://twitter.com/viren760) · [Instagram](https://instagram.com/mr._ivirendra) · [Email](mailto:virendragautam760@gmail.com)
+**Send me your site link and the problem you're facing, and I'll reply with a clear plan.**
 
-[Buy me a coffee](https://www.buymeacoffee.com/virendra)
+[![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://twitter.com/viren760)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/mr._ivirendra)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/virendra)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
+
+</div>

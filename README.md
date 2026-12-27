@@ -36,11 +36,7 @@ I love building web apps with PHP, HTML, CSS, JavaScript and Java. 🌱 Currentl
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=wordpress,php,laravel,java,js,jquery,html,css,bootstrap,mysql,nodejs,express,mongodb&perline=6" alt="WordPress, PHP, Laravel, Java, JavaScript, jQuery, HTML, CSS, Bootstrap, MySQL, Node.js, Express, MongoDB" />
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=aws,docker,firebase,linux,git,postman,babel,figma,xd&perline=9" alt="AWS, Docker, Firebase, Linux, Git, Postman, Babel, Figma, Adobe XD" />
+<img src="https://skillicons.dev/icons?i=wordpress,php,laravel,java,js,jquery,html,css,bootstrap,mysql,nodejs,express,mongodb,aws,docker,firebase,linux,git,postman,babel,figma,xd&perline=11" alt="WordPress, PHP, Laravel, Java, JavaScript, jQuery, HTML, CSS, Bootstrap, MySQL, Node.js, Express, MongoDB, AWS, Docker, Firebase, Linux, Git, Postman, Babel, Figma, Adobe XD" />
 
 </div>
 

@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=I+build+fast%2C+responsive+websites;Custom+themes%2C+plugins+and+online+stores;Speed+optimization+and+hacked+site+recovery" alt="I build fast, responsive websites" />
 
-[![Hire me on Upwork](assets/hire-upwork.svg)](https://www.upwork.com/freelancers/~01eee836f24b8b6328?utm_campaign=LLM_claude_MCP_freelancerprofile&utm_content=freelancerprofile&utm_medium=LLM&utm_source=claude)
+[![Hire me on Upwork](assets/upwork-button.svg)](https://www.upwork.com/freelancers/~01eee836f24b8b6328?utm_campaign=LLM_claude_MCP_freelancerprofile&utm_content=freelancerprofile&utm_medium=LLM&utm_source=claude)
 [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/virendra-gautam760)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:virendragautam760@gmail.com)
 

@@ -51,6 +51,13 @@ I love building web apps with PHP, HTML, CSS, JavaScript and Java. 🌱 Currentl
 | Grace Under Fire (Texas) | Fire safety compliance website |
 | Evergreen Power UK | Custom WordPress website |
 
+## 💻 Code on GitHub
+
+| Repository | What it is | Built with |
+|---|---|---|
+| [Calendar](https://github.com/Vinu-pihu/Calendar) | Monthly calendar with month and year jump | HTML, CSS, JavaScript |
+| [my-resume](https://github.com/Vinu-pihu/my-resume) | My portfolio website | HTML, CSS, Bootstrap, JavaScript |
+
 ## 📫 Let's Work Together
 
 <div align="center">

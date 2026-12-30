@@ -16,21 +16,15 @@
 
 Is your website slow, broken, or not bringing in leads or sales? I build and fix websites that load fast, work on every device, and are easy to maintain.
 
-| 🗓️ Experience | 🌐 Websites | ⚡ PageSpeed | 📍 Based in |
-|:---:|:---:|:---:|:---:|
-| **8+ years** | **70+ delivered** | **90–96** | **Delhi, India** |
+<img src="assets/stats.svg" width="100%" alt="8+: Years experience; 70+: Websites delivered; 90–96: PageSpeed scores; Delhi: India" />
 
-I love building web apps with PHP, HTML, CSS, JavaScript and Java. 🌱 Currently learning **Data Structures and Algorithms**.
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🚀 What I Do
 
-| | |
-|---|---|
-| 🎨 **WordPress** | Custom themes, plugins, Elementor, redesigns |
-| 🛒 **E-commerce** | WooCommerce, Shopify, BigCommerce, payment gateways |
-| ⚡ **Performance** | Core Web Vitals, caching, CDN, image cleanup |
-| 🛡️ **Care** | Bug fixes, malware removal, maintenance, migrations |
-| 🔗 **Automation** | Zoho CRM, HubSpot, Mailchimp, WhatsApp API |
+<img src="assets/services.svg" width="100%" alt="WordPress: Custom themes, plugins, Elementor, redesigns; E-commerce: WooCommerce, Shopify, payment gateways; Performance: Core Web Vitals, caching, CDN, images; Security and Care: Bug fixes, malware removal, maintenance; Automation: Zoho CRM, HubSpot, Mailchimp, WhatsApp API; Web Apps: PHP, Laravel, JavaScript, Node.js" />
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🛠️ Tech Stack
 
@@ -40,16 +34,13 @@ I love building web apps with PHP, HTML, CSS, JavaScript and Java. 🌱 Currentl
 
 </div>
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
 ## 📂 Selected Work
 
-| Project | Type |
-|---|---|
-| Adventure travel website | Fully customized WordPress |
-| Blossom Hampers (Australia) | Shopify gift hamper store |
-| Erskine Construction Group (DFW) | Construction company website |
-| Hit Back Law (Laredo, TX) | Personal injury law firm website |
-| Grace Under Fire (Texas) | Fire safety compliance website |
-| Evergreen Power UK | Custom WordPress website |
+<img src="assets/work.svg" width="100%" alt="Adventure Travel: Fully customized WordPress site; Blossom Hampers: Shopify gift hamper store, Australia; Erskine Construction: Construction company website, DFW; Hit Back Law: Personal injury law firm, Laredo TX; Grace Under Fire: Fire safety compliance, Texas; Evergreen Power UK: Custom WordPress website" />
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 💻 Code on GitHub
 
@@ -57,6 +48,8 @@ I love building web apps with PHP, HTML, CSS, JavaScript and Java. 🌱 Currentl
 |---|---|---|
 | [Calendar](https://github.com/Vinu-pihu/Calendar) | Monthly calendar with month and year jump | HTML, CSS, JavaScript |
 | [my-resume](https://github.com/Vinu-pihu/my-resume) | My portfolio website | HTML, CSS, Bootstrap, JavaScript |
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 📫 Let's Work Together
 
